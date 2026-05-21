@@ -28,7 +28,7 @@ https://hasnainsafi01.github.io/Temperature-Converter/
 Random Password Generator
 https://hasnainsafi01.github.io/Random-Password-Generator/
 
-<h3>Nagative & Positive Number Checker</h3>
+Nagative & Positive Number Checker
 https://hasnainsafi01.github.io/Positive-Or-Negative-Number-
 
 Digital clock
